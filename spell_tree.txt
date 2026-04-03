@@ -1,0 +1,130 @@
+SPELL CRAFTING TREE
+===================
+
+Tier 0: Dusts
+-------------
++-- Runes dust
++-- Fire dust
++-- Ice dust
++-- Skeleton dust
++-- Dragon dust
++-- Magic dust
+
+
+Tier 1: Basic Spells (single dust)
+----------------------------------
++-- Fire spell
+|   +-- Ingredient: Fire dust
+|   +-- Effect: Simple fire bolt, small burn
+|
++-- River spell
+|   +-- Ingredient: Ice dust
+|   +-- Effect: Water/ice bolt, small slow or push
+|
++-- Storm spell
+|   +-- Ingredient: Runes dust + Fire dust or Ice dust
+|   +-- Effect: Small area spark/drizzle around caster
+|
++-- Stone spell
+    +-- Ingredient: Skeleton dust or Runes dust
+    +-- Effect: evoke skeleton, small duration
+
+
+Tier 2: Dual-Element Combos (two dusts)
+---------------------------------------
+
+Fire spell branch
++-- Steam Burst
+|   +-- Ingredients: Fire dust + Ice dust
+|   +-- Effect: Short-range blast, mixed damage, brief blind
+|
++-- Ashen Grasp
+|   +-- Ingredients: Fire dust + Skeleton dust
+|   +-- Effect: Burning damage plus minor lifesteal
+|
++-- Guided Flame
+    +-- Ingredients: Fire dust + Runes dust
+    +-- Effect: Homing fire projectile
+
+
+River spell branch
++-- Frozen Current
+|   +-- Ingredients: Ice dust + Runes dust
+|   +-- Effect: Wide river/line that slows and gently pushes
+|
++-- Frozen Grave
+    +-- Ingredients: Ice dust + Skeleton dust
+    +-- Effect: Area slow plus damage over time
+
+
+Storm spell branch
++-- Elemental Storm
+|   +-- Ingredients: Fire dust + Ice dust
+|   +-- Effect: Alternating fire/ice hits in an area
+|
++-- Bouncing Thunder
+    +-- Ingredients: Fire dust + Runes dust
+    +-- Effect: Projectile that bounces between enemies
+
+
+Stone spell branch
++-- Bone Wall
+|   +-- Ingredients: Skeleton dust + Runes dust
+|   +-- Effect: Stationary wall that blocks and damages on contact
+|
++-- Shattering Spikes
+    +-- Ingredients: Skeleton dust + Ice dust
+    +-- Effect: Spikes that shatter, dealing extra damage
+
+
+Tier 3: Catalyst Upgrades (add rare dusts)
+------------------------------------------
+
+Dragon dust upgrades
++-- Dragon Fire Spell
+|   +-- Base: Any Fire spell
+|   +-- Add: Dragon dust
+|   +-- Effect: Large cone/line, big burn, knockback
+|
++-- Tempest Roar
+|   +-- Base: Any Storm spell
+|   +-- Add: Dragon dust
+|   +-- Effect: Aura storm scaling with enemies hit
+|
++-- Dragon Bastion
+    +-- Base: Any Stone spell
+    +-- Add: Dragon dust
+    +-- Effect: Stronger armor / brief invulnerability windows
+
+
+Magic dust upgrades
++-- Enchanted Fire
+|   +-- Base: Any Fire spell
+|   +-- Add: Magic dust
+|   +-- Effect: Lower cost, extra projectile, or cast-twice
+|
++-- Enchanted River
+|   +-- Base: Any River spell
+|   +-- Add: Magic dust
+|   +-- Effect: Wider line, longer slow
+|
++-- Enchanted Storm
+|   +-- Base: Any Storm spell
+|   +-- Add: Magic dust
+|   +-- Effect: Extra chains, larger radius
+|
++-- Enchanted Stone
+    +-- Base: Any Stone spell
+    +-- Add: Magic dust
+    +-- Effect: More HP, small damage reflection
+
+
+Tier 4: Fusions (optional late-game)
+------------------------------------
++-- Inferno Maelstrom
+|   +-- Fusion: Dragon Fire Spell + Elemental Storm (fire-based)
+|   +-- Effect: Moving vortex of fire/lightning
+|
++-- Glacial Citadel
+    +-- Fusion: Enchanted River + Stone spell
+    +-- Effect: Zone that slows, protects, and damages over time
