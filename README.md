@@ -7,7 +7,7 @@
 **Target Audience**: Card game and RPG enthusiasts  
 **Core Inspiration**: Magic: The Gathering (1997) - Shandalar
 
-Arcane Wanderer combines overworld exploration, resource management, and tactical card-based combat [page:1]. Players traverse a procedurally generated world map, collecting cards and resources while preventing rival mages from conquering the realm through strategic duels.
+Arcane Wanderer combines overworld exploration, resource management, and tactical card-based combat [page:1]. Players traverse a procedurally generated world map, collecting cards and resources wh[...]
 
 ---
 
@@ -209,10 +209,4 @@ Arcane Wanderer combines overworld exploration, resource management, and tactica
   "world_state": {
     "explored_tiles": [...],
     "defeated_enemies": [...],
-    "mage_progress": {...}
-  }
-}
-
-
-
-
+    "mage
